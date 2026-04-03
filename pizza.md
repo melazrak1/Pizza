@@ -6,3 +6,4 @@ contient
 - lardons
 - capres
 - mozzarella 
+- ananas
