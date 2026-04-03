@@ -3,7 +3,6 @@
 contient 
 - pate
 - tomates 
-- lardons
+- tofu
 - capres
 - mozzarella 
-- ananas
