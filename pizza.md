@@ -4,3 +4,4 @@ contient
 - pate
 - tomates 
 - lardons
+- capres
