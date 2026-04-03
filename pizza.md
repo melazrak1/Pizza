@@ -6,3 +6,4 @@ contient
 - tofu
 - capres
 - mozzarella 
+- huile
